@@ -94,10 +94,6 @@ export default function Findings() {
                     <td>Contains bidirectional connections</td>
                     <td>Yes</td>
                 </tr>
-                <tr>
-                    <td>Contains duplicate edges in the same direction</td>
-                    <td>No</td>
-                </tr>
             </tbody>
         </table>
     </div>
